@@ -1,6 +1,3 @@
-Change Log
-
-# Change Log
 ## Features added for next release
 - Nothing yet
 
