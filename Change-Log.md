@@ -1,5 +1,5 @@
 ## Features added for next release
-- Nothing yet
+- Basic utils 1.26
 
 ## 0.9.27
 _2017-07-12_
