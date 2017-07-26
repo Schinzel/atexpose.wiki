@@ -1,5 +1,5 @@
 ## Features added for next release
-- Basic utils 1.26
+- Basic-utils 1.26
 
 ## 0.9.27
 _2017-07-12_
@@ -7,7 +7,7 @@ _2017-07-12_
 
 ## 0.9.26
 _2017-07-10_
-- New basic-util version 1.24
+- New basic-utils version 1.24
 - Text parser: text qualifier is now single quote instead of double quote
 - `AtExpose.expose` added for conciser set ups. 
 - AWS Simple Queue Service supported
@@ -20,7 +20,7 @@ _2017-07-10_
 _2017-06-23_
 - Removed proprietary JsonOrdered. 
 - Better error messages from exposed code including class, method and line number. 
-- Logger encryption replaced proprietary with cipher from basic utils.
+- Logger encryption replaced proprietary with cipher from basic-utils.
 
 ## 0.9.24
 - Uses the crypto from basic-utils instead
