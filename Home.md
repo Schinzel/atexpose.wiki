@@ -1,1 +1,38 @@
-Welcome to the atexpose wiki!
+## Features added for next release
+- Basic-utils 1.26
+
+## 0.9.27
+_2017-07-12_
+- Can now attach properties with thrown exceptions.
+
+## 0.9.26
+_2017-07-10_
+- New basic-utils version 1.24
+- Text parser: text qualifier is now single quote instead of double quote
+- `AtExpose.expose` added for conciser set ups. 
+- AWS Simple Queue Service supported
+    - `JsonRpcParser` added - Parses [JSON-RPC 2.0](http://www.jsonrpc.org/specification) messages. 
+    - `SqsChannel` added - Reads messages from an SQS queue.
+    - Added exposed method `sendToQueue(String queueProducerName, String message)` that sends a message to a queue. 
+    - Added `AtExpose.addQueueProducer(String queueProducerName, IQueueProducer queueProducer)` that adds queue producers to a collection.
+
+## 0.9.25
+_2017-06-23_
+- Removed proprietary JsonOrdered. 
+- Better error messages from exposed code including class, method and line number. 
+- Logger encryption replaced proprietary with cipher from basic-utils.
+
+## 0.9.24
+- Uses the crypto from basic-utils instead
+
+## 0.9.23
+- Removed see-alsos annotation
+
+## 0.9.22
+- Can now expose package private methods
+
+## 0.9.21
+- More detailed error messages. 
+
+## 0.9.20
+- Refactoring. 
