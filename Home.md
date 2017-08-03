@@ -1,5 +1,8 @@
 ## Features added for next release
 - Basic-utils 1.26
+- Scheduled Tasks
+    - Now supports time zones
+    - `addTask` renamed to `addMinuteTask`
 
 ## 0.9.27
 _2017-07-12_
