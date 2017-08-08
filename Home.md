@@ -2,7 +2,7 @@
 - Nothing yet
 
 ## 0.9.28
-_2017_08_08_
+_2017-08-08_
 - Basic-utils 1.26
 - Scheduled Tasks
     - Now supports time zones
