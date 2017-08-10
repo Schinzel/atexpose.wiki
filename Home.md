@@ -1,5 +1,6 @@
 ## Features added for next release
 - Logging
+    - Bug fix: execution time is now reported correctly
     - Bug fix: `addEventLogger` and `addErrorLogger` previously exchanged `logFormatter` and `logWriter` when exposed. 
     - `logFormatter` and `logWriter` are now derived on their enum names rather than their class names.
     - Default logFormatter is now json
