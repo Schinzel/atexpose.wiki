@@ -1,5 +1,9 @@
 ## Features added for next release
-- Nothing yet
+- Logging
+    - Bug fix: `addEventLogger` and `addErrorLogger` previously exchanged `logFormatter` and `logWriter` when exposed. 
+    - `logFormatter` and `logWriter` are now derived on their enum names rather than their class names.
+    - Default logFormatter is now json
+    - Default logWriter is now system_out
 
 ## 0.9.28
 _2017-08-08_
