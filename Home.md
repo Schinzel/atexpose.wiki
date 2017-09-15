@@ -1,4 +1,8 @@
 ## Features added for next release
+- Nothing yet
+
+## 0.9.29
+_2017-09-15_
 - Basic-utils 1.28
 - Logging
     - Bug fix: execution time is now reported correctly
