@@ -1,4 +1,5 @@
 ## Features added for next release
+- Basic-utils 1.28
 - Logging
     - Bug fix: execution time is now reported correctly
     - Bug fix: `addEventLogger` and `addErrorLogger` previously exchanged `logFormatter` and `logWriter` when exposed. 
