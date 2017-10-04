@@ -1,5 +1,8 @@
 ## Features added for next release
+## 0.9.31
+_2017-10-04_
 - Basic-utils 1.30
+- Bug fix: Handles calls from browser sync
 
 ## 0.9.30
 _2017-09-15_
