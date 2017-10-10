@@ -17,7 +17,7 @@ A dispatcher consists of
 3. A wrapper - Wraps the response
 4. Zero, one of multiple logs
 
-![Object Diagram](https://docs.google.com/drawings/d/18zt7IFgz5me7BNJbJP1OivoQhMA7reeDlK6zoP3TLiw/edit?usp=sharing)
+![Object Diagram](https://docs.google.com/drawings/d/e/2PACX-1vRK1kiOCWuwzFy_dq8s3Xk0RWQO85wvDa_aGZxCZg3KVMUhDK1da-ctQknM4HtvVVeLlTWcHwC17X6_/pub?w=960&h=720)
 
 
 
