@@ -1,9 +1,8 @@
-AtExpose consists of:
-* An API
-* A set of dispatcher
+@Expose consists of:
+1. An API
+2. A set of dispatcher
 
-* The API is defines the methods that can be invoke. 
-* The dispatchers are responsible for receiving incoming requests, processing the requests and sending the response.
+The API is defines the methods that can be invoked. The dispatchers are responsible for receiving incoming requests, processing the requests and sending the response.
 
 The main components of the API are 
 1. Methods
