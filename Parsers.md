@@ -1,7 +1,8 @@
 ### TextParser
-`setIt "44"`
+`doSomething 123, "monkey"`
 
 ### UrlParser
+`doSomething?arg1=123&arg2=monkey`
 
 ### JsonRpcParser
-`{"method": "doSomething", "params": {"para1": "my_string", "para2": 12.45, "para3: true}}`
+`{"method": "doSomething", "params": {"arg1": 123, "arg2": monkey}}`
