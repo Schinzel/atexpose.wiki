@@ -1,0 +1,12 @@
+### CsvWrapper
+A simple return with comma separated values. 
+
+### WebWrapper
+For wrapping responses to send to a browser. 
+Sets HTTP response header. 
+Handles
+1. Static files. Examples: HTML, CSS, image files, JavaScript files.
+2. POST and GET requests
+For text files supports server side includes
+1. Files. Syntax: `<!--#include file="header.html" -->`
+2. Variables. Syntax: `<!--#echo var="my_var" -->`
