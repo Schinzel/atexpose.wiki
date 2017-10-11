@@ -8,6 +8,6 @@ Handles
 1. Static files. Examples: HTML, CSS, image files, JavaScript files.
 2. POST and GET requests
 
-Server side includes are supported for text files
-1. Files. Syntax: `<!--#include file="header.html" -->`
-2. Variables. Syntax: `<!--#echo var="my_var" -->`
+Server side includes are supported for text files.
+1. File includes. Syntax: `<!--#include file="header.html" -->`
+2. Variables include. Syntax: `<!--#echo var="my_var" -->`
