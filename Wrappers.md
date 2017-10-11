@@ -7,6 +7,7 @@ Sets HTTP response header.
 Handles
 1. Static files. Examples: HTML, CSS, image files, JavaScript files.
 2. POST and GET requests
-For text files supports server side includes
+
+Server side includes are supported for text files
 1. Files. Syntax: `<!--#include file="header.html" -->`
 2. Variables. Syntax: `<!--#echo var="my_var" -->`
