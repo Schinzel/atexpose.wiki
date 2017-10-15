@@ -1,4 +1,6 @@
 ## Features added for next release
+- Dispatchers are built using stand alone builders instead of mainly metods or chained builders in main @Expose class. As such several methods has been removed from AtExpose, for example `startCli` and `getWebServerBuilder`. A set of classes has been added, for example `CliFactory` and `ScheduledTaskFactory`.
+
 ## 0.9.31
 _2017-10-04_
 - Basic-utils 1.30
