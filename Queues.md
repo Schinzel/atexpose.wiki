@@ -60,6 +60,8 @@ AtExpose.create()
 ```
 ### Start sending messages to queue
 In the command line interface type:
-`sendToQueue MyFirstSqsProducer, '{"method": "doHeavyBackgroundJob", "params": {"Int": 123}}'`
+`
+sendToQueue MyFirstSqsProducer, '{"method": "doHeavyBackgroundJob", "params": {"Int": 123}}'
+`
 
 
