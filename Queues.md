@@ -23,14 +23,22 @@ public class JobClass {
 ### Step 2 - Set up a consumer
 On the system with the exposed method, start a consumer. 
 ```java
-SqsConsumerFactory.builder()
-	.awsAccessKey(AWS.ACCESS_KEY)
-	.awsSecretKey(AWS.SECRET_KEY)
-	.queueUrl(AWS.QUEUE_URL)
-	.region(Regions.EU_WEST_1)
-	.name("MyFirstSqsConsumer")
-	.noOfThreads(2)
-	.accessLevel(1)
-	.build();
+AtExpose.create()
+	//Expose sample class
+	.expose(new JobClass())
+	//Start SQS consumer
+	.startDispatcher(getSqsConsumer());
+
+private static IDispatcher getSqsConsumer() {
+	return SqsConsumerFactory.builder()
+		.awsAccessKey(AWS.ACCESS_KEY)
+		.awsSecretKey(AWS.SECRET_KEY)
+		.queueUrl(AWS.QUEUE_URL)
+		.region(Regions.EU_WEST_1)
+		.name("MyFirstSqsConsumer")
+		.noOfThreads(2)
+		.accessLevel(1)
+		.build();
+}
 ```
 
