@@ -3,7 +3,7 @@ Queues are a great way to reduce complexity in a system. By using message queues
 # Queues in @Expose
 @Expose supports receiving requests through Amazons SQS - Simple Queue Service. To make life easier there is a stand alone utility class for adding requests to the queue.
 
-A message queue has two main components; a producer and a consumer. A producer puts messages on the queue and a consumer consumes the messages from the queue. 
+A message queue has two main components; a producer and a consumer. A producer puts messages on the queue and a consumer consumes the messages from the queue. For @Expose messages are requests. 
 
 ## Consumer
 A consumer is a dispatcher like for example the command line interface which gets its request by reading from an SQS queue.
