@@ -58,5 +58,8 @@ AtExpose.create()
 	//Add the queue producer to @Expose
 	.addQueueProducer("MyFirstSqsProducer", sqsProducer);
 ```
+### Start sending messages to queue
+In the command line interface type:
+`sendToQueue MyFirstSqsProducer, '{"method": "doHeavyBackgroundJob", "params": {"Int": 123}}'`
 
 
