@@ -7,7 +7,7 @@ A message queue has two main components; a producer and a consumer. A producer p
 ## Sample
 Prerequisites. An [AWS SQS Fifo queue](http://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/FIFO-queues.html). 
 
-### Step 1 - Expose a method
+### Step 1 - On system 1 expose a method
 ```java
 public class JobClass {
 
@@ -20,7 +20,7 @@ public class JobClass {
 }
 ```
 
-### Step 2 - Set up a consumer
+### Step 2 - On system 1 set up a consumer
 On the system with the exposed method, start a consumer. 
 ```java
 AtExpose.create()
@@ -41,4 +41,22 @@ private static IDispatcher getSqsConsumer() {
 		.build();
 }
 ```
+
+### Step 3 - On system 2 set up a producer
+```java
+//Create a SqsProducer that can put messages on an AWS SQS queue.
+IQueueProducer sqsProducer = SqsProducer.builder()
+	.awsAccessKey(AWS.ACCESS_KEY)
+	.awsSecretKey(AWS.SECRET_KEY)
+	.region(Regions.EU_WEST_1)
+	.queueUrl(AWS.QUEUE_URL)
+	.sqsQueueType(SqsQueueType.FIFO)
+	.build();
+AtExpose.create()
+	//Start a command line interface
+	.startDispatcher(CliFactory.create())
+	//Add the queue producer to @Expose
+	.addQueueProducer("MyFirstSqsProducer", sqsProducer);
+```
+
 
