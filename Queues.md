@@ -57,7 +57,7 @@ private static IDispatcher getSqsConsumer() {
 }
 ```
 
-### Step 3 - On system 2 set up a producer
+### Step 3 - On system 2 add requests to the queue
 ```java
 //Create a SqsProducer that can put messages on an AWS SQS queue.
 IQueueProducer sqsProducer = SqsProducer.builder()
@@ -74,10 +74,5 @@ String jsonRpc = JsonRpc.builder()
 	.build()
 	.toString();
 sqsProducer.send(jsonRpc);
-```
-### Start sending messages to queue
-In the command line interface type:
-```
-sendToQueue MyFirstSqsProducer, '{"method": "doHeavyBackgroundJob", "params": {"Int": 123}}'
 ```
 
