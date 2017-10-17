@@ -1,10 +1,19 @@
-Queues are a great way to reduce the complexity in a system. By using message queues the different parts of the system do not get intertwined. By having a system that is decoupled it will be easier to understand and easier to change. You can easily have some parts on AWS, some on Azure and some on your own servers. 
+Queues are a great way to reduce complexity in a system. By using message queues the different parts of the system do not get intertwined. By having a system that is decoupled it will be easier to understand and easier to change. You can easily have some parts on AWS, some on Azure and some on your own servers. 
 
+# Queues in @Expose
 @Expose supports sending and receiving message through Amazons SQS - Simple Queue Service.
 
 A message queue has two main components; a producer and a consumer. A producer puts messages on the queue and a consumer consumes the messages from the queue. 
 
-## Sample
+## Producers
+An @Expose instance has a zero, one or several of producers. 
+
+## Consumers
+A consumer is a dispatcher like for example the command line interface. 
+
+
+
+# Sample
 Prerequisites. An [AWS SQS Fifo queue](http://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/FIFO-queues.html). 
 
 ### Step 1 - On system 1 expose a method
