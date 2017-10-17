@@ -13,7 +13,6 @@ To add requests you can simply add requests to the queue in which ever manner su
 1, `JsonRpc` formats request in the expected JSON RPC format. 
 2. `SqsProducer` adds requests to the SQS queue. 
 
-```
 ## Message format
 Messages are send in [JSON-RPC 2.0](http://www.jsonrpc.org/specification) format
 ```json
