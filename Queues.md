@@ -17,8 +17,11 @@ Messages are put on the queue using the exposed method `sendToQueue`
 ```java
 public String sendToQueue(String queueProducerName, String message)
 ```
-
-
+## Message format
+Messages are send in [JSON-RPC 2.0](http://www.jsonrpc.org/specification) format
+```json
+{"method": "doSomething", "params": {"para1": 23, "para2": 42}}
+```
 
 # Sample
 Prerequisites. An [AWS SQS Fifo queue](http://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/FIFO-queues.html). 
