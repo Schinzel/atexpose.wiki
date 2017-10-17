@@ -5,11 +5,18 @@ Queues are a great way to reduce complexity in a system. By using message queues
 
 A message queue has two main components; a producer and a consumer. A producer puts messages on the queue and a consumer consumes the messages from the queue. 
 
-## Producers
-An @Expose instance has a zero, one or several of producers. 
-
 ## Consumers
 A consumer is a dispatcher like for example the command line interface. 
+
+## Producers
+An @Expose instance has a zero, one or several producers. A producer is added to an @Expose instance using the below method: 
+```java
+addQueueProducer(String queueProducerName, IQueueProducer queueProducer)
+```
+Messages are put on the queue using the exposed method `sendToQueue`
+```java
+public String sendToQueue(String queueProducerName, String message)
+```
 
 
 
@@ -69,8 +76,7 @@ AtExpose.create()
 ```
 ### Start sending messages to queue
 In the command line interface type:
-`
+```
 sendToQueue MyFirstSqsProducer, '{"method": "doHeavyBackgroundJob", "params": {"Int": 123}}'
-`
-
+```
 
