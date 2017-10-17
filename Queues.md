@@ -9,7 +9,7 @@ A message queue has two main components; a producer and a consumer. A producer p
 A consumer is a dispatcher like for example the command line interface which gets its request by reading from an SQS queue.
 
 ## Producer
-Requests can be added to a SQS queue in any manner. There does exists two utility classes to facilitate adding messages to the queue:
+Requests can be added to a SQS queue in any manner. There does exist two utility classes to facilitate adding messages to the queue:
 1. `JsonRpc` formats request in the expected JSON RPC format. 
 2. `SqsProducer` adds requests to the SQS queue. 
 
