@@ -1,21 +1,18 @@
-Queues are a great way to reduce complexity in a system. By using message queues the different parts of the system do not get intertwined. By having a system that is decoupled it will be easier to understand and easier to change. You can easily have some parts on AWS, some on Azure and some on your own servers. 
+Queues are a great way to reduce complexity in a system. By using message queues the different parts of the system do not get intertwined. By having a system that is decoupled it will be easier to understand, easier to change and several other benefits. You can easily have some parts on AWS, some on Azure and some on your own servers. 
 
 # Queues in @Expose
-@Expose supports sending and receiving message through Amazons SQS - Simple Queue Service.
+@Expose supports receiving requests through Amazons SQS - Simple Queue Service. To make life easier there is a stand alone utility class for adding requests to the queue.
 
 A message queue has two main components; a producer and a consumer. A producer puts messages on the queue and a consumer consumes the messages from the queue. 
 
-## Consumers
-A consumer is a dispatcher like for example the command line interface. 
+## Consumer
+A consumer is a dispatcher like for example the command line interface which gets its request by reading from an SQS queue.
 
-## Producers
-An @Expose instance has a zero, one or several producers. A producer is added to an @Expose instance using the below method: 
-```java
-addQueueProducer(String queueProducerName, IQueueProducer queueProducer)
-```
-Messages are put on the queue using the exposed method `sendToQueue`
-```java
-public String sendToQueue(String queueProducerName, String message)
+## Producer
+To add requests you can simply add requests to the queue in which ever manner suits you. There does exists two utility classes
+1, `JsonRpc` formats request in the expected JSON RPC format. 
+2. `SqsProducer` adds requests to the SQS queue. 
+
 ```
 ## Message format
 Messages are send in [JSON-RPC 2.0](http://www.jsonrpc.org/specification) format
@@ -71,11 +68,13 @@ IQueueProducer sqsProducer = SqsProducer.builder()
 	.queueUrl(AWS.QUEUE_URL)
 	.sqsQueueType(SqsQueueType.FIFO)
 	.build();
-AtExpose.create()
-	//Start a command line interface
-	.startDispatcher(CliFactory.create())
-	//Add the queue producer to @Expose
-	.addQueueProducer("MyFirstSqsProducer", sqsProducer);
+
+String jsonRpc = JsonRpc.builder()
+	.methodName("doHeavyBackgroundJob")
+	.argument("Int", String.valueOf(i))
+	.build()
+	.toString();
+sqsProducer.send(jsonRpc);
 ```
 ### Start sending messages to queue
 In the command line interface type:
