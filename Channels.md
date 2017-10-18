@@ -1,3 +1,5 @@
+# Purpose
+
 The purpose of a channel is to read incoming messages and to write outgoing responses.
 
 # Available Channels
