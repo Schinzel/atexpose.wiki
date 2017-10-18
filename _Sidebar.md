@@ -1,5 +1,5 @@
 * Dispatcher
-    * Channel
+    * [Channel](https://github.com/Schinzel/atexpose/wiki/Channels)
     * Parser
     * Wrapper
     * Loggers
