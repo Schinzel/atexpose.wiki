@@ -1,9 +1,11 @@
+# Purpose
 The purpose of a wrapper is to wrap outgoing responses. 
 
-### CsvWrapper
+# Available Wrappers
+## CsvWrapper
 A simple return with comma separated values. 
 
-### WebWrapper
+## WebWrapper
 For wrapping responses to send to a browser. 
 Sets HTTP response header. 
 Handles
