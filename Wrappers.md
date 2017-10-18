@@ -1,3 +1,5 @@
+The purpose of a wrapper is to wrap outgoing responses. 
+
 ### CsvWrapper
 A simple return with comma separated values. 
 
