@@ -1,3 +1,5 @@
+The purpose of a channel is to read incoming messages and to write outgoing responses.
+
 ### CommandLineChannel
 Reads from and writes to system out. 
 
