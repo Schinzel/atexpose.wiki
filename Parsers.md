@@ -1,3 +1,5 @@
+The purpose of a parser is to parse incoming messages.
+
 ### TextParser
 `doSomething 123, "monkey"`
 
