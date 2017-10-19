@@ -1,7 +1,7 @@
 ## Features added for next release
 - Added exposed method `startTime` which returns the time the instance was started.
 
-## 0.9.31
+## 0.9.32
 _2017-10-16_
 - Dispatchers are built using stand alone builders instead of mainly metods or chained builders in main @Expose class. As such several methods has been removed from AtExpose, for example `startCli` and `getWebServerBuilder`. A set of factory classes has been added, for example `CliFactory` and `ScheduledTaskFactory`.
 
