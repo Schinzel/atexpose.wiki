@@ -1,4 +1,8 @@
 ## Features added for next release
+- Nothing yet
+
+## 0.9.33
+_2017-10-19_
 - Added exposed method `startTime` which returns the time the instance was started.
 
 ## 0.9.32
