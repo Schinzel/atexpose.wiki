@@ -1,5 +1,5 @@
 ## Features added for next release
-- Nothing yet
+- Basic-utils 1.31
 
 ## 0.9.33
 _2017-10-19_
