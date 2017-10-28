@@ -1,6 +1,6 @@
 ## Features added for next release
 - Basic-utils 1.31
-- Can set custom 404 pages
+- Can set custom 404 page
 
 ## 0.9.33
 _2017-10-19_
