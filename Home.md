@@ -3,6 +3,7 @@
 - Can set custom 404 page
 - ScheduledTask/Report builder: `zoneId` -> `timeZone`
 - AtExpose new method: `start(Iterable<IDispatcher> dispatchers)`
+- API new method for more concise code: `addArgument(Sring name, DataType dataType, String description)`
 
 ## 0.9.33
 _2017-10-19_
