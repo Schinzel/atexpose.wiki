@@ -1,6 +1,8 @@
 ## Features added for next release
 - Basic-utils 1.31
 - Can set custom 404 page
+- ScheduledTask/Report builder: `zoneId` -> `timeZone`
+- AtExpose new method: `start(Iterable<IDispatcher> dispatchers)`
 
 ## 0.9.33
 _2017-10-19_
