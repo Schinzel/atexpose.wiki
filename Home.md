@@ -1,4 +1,8 @@
 ## Features added for next release
+- Nothing yet
+
+## 0.9.34
+_2017-10-31_
 - Basic-utils 1.31
 - Can set custom 404 page
 - ScheduledTask/Report builder: `zoneId` -> `timeZone`
