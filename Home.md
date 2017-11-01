@@ -1,5 +1,5 @@
 ## Features added for next release
-- Nothing yet
+- WebWrapper. Include files can contain other include files which in turn can contain other include files and so on.
 
 ## 0.9.34
 _2017-10-31_
