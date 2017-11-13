@@ -1,6 +1,10 @@
 ## Features added for next release
 - Nothing yet
 
+## 0.9.36
+_2017-11-13_
+- Exposed method `startTime`. Returns time in UTC and Swedish time. 
+
 ## 0.9.35
 _2017-11-05_
 - WebWrapper. Include files can contain other include files which in turn can contain other include files and so on.
