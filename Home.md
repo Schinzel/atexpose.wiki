@@ -1,5 +1,6 @@
 ## Features added for next release
-- Nothing yet
+- Added validation required argument count of exposed methods
+- Refactored: MethodObject
 
 ## 0.9.36
 _2017-11-13_
