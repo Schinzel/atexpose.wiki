@@ -1,6 +1,7 @@
 ## Features added for next release
 - Added validation required argument count of exposed methods
-- Upgraded dependencies. Removed unused common-codec
+- Upgraded dependencies 
+- Removed unused dependency common-codec
 
 ## 0.9.36
 _2017-11-13_
