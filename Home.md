@@ -1,6 +1,10 @@
 ## Features added for next release
 - Nothing yet
 
+## 0.9.38
+_2020-01-03_
+- Upgraded dependencies 
+
 ## 0.9.37
 _2019-07-25_
 - Added validation required argument count of exposed methods
