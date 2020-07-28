@@ -1,5 +1,5 @@
 ## Features added for next release
-- Nothing yet
+- API requests prefixed with `api` instead of `call`
 
 ## 0.9.38
 _2020-01-03_
