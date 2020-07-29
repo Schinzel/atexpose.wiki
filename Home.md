@@ -1,5 +1,6 @@
 ## Features added for next release
 - API requests prefixed with `api` instead of `call`
+- Support for aliases removed
 
 ## 0.9.38
 _2020-01-03_
