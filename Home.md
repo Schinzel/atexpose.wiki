@@ -3,6 +3,10 @@
 - Aliases are no longer supported
 - Data types `Float` and `JSONObject` are no longer supported
 
+## 0.9.39
+_2020-10-22_
+- Upgraded dependencies 
+
 ## 0.9.38
 _2020-01-03_
 - Upgraded dependencies 
